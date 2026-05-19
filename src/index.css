@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+@theme {
+  --font-display: "Press Start 2P", cursive;
+  --font-ui: "VT323", monospace;
+  
+  --color-primary: #7C3AED;
+  --color-secondary: #A78BFA;
+  --color-accent: #F43F5E;
+  --color-bg-dark: #0F0F23;
+  --color-text-main: #E2E8F0;
+}
+
+@keyframes loading {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0%); }
+  100% { transform: translateX(100%); }
+}
+
+@utility pixel-border {
+  box-shadow: 0 -4px 0 0 #000, 0 4px 0 0 #000, -4px 0 0 0 #000, 4px 0 0 0 #000;
+}
+
+@utility pixel-border-sm {
+  box-shadow: 0 -2px 0 0 #000, 0 2px 0 0 #000, -2px 0 0 0 #000, 2px 0 0 0 #000;
+}
+
+@utility pixel-shadow {
+  box-shadow: 6px 6px 0 0 rgba(0,0,0,0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0F0F23;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #7C3AED;
+  border: 2px solid #000;
+}

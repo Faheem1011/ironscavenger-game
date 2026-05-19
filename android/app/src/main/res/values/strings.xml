@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Iron Scavenger</string>
+    <string name="title_activity_main">Iron Scavenger</string>
+    <string name="package_name">com.ironscavenger.game</string>
+    <string name="custom_url_scheme">com.ironscavenger.game</string>
+</resources>
